@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Toothpaste",
+    "category": "bathroom",
+    "source": "Online",
+    "brand": "Colgate",
+    "quantity": 3,
+    "price": 2.5,
+    "discription": "dgvsjchgecvasgcbeighvuegvgaehdvcigeviu"
+  },
+  {
+    "id": 2,
+    "name": "Tooth",
+    "category": "bathroom",
+    "source": "Online",
+    "brand": "Colgate",
+    "quantity": 3,
+    "price": 2.5,
+    "discription": "dgvsjchgecvasgcbeighvuegvgaehdvcigeviu"
+  },
+  {
+    "id": 3,
+    "name": "EarPod",
+    "category": "Electronics",
+    "source": "Online",
+    "brand": "Oraimo",
+    "quantity": 300,
+    "price": 2.5,
+    "discription": "dgvsjchgecvasgcbeighvuegvgaehdvcigeviu"
+  },
+  {
+    "id": 4,
+    "name": "Cream",
+    "category": "SkinCare",
+    "source": "Online",
+    "brand": "Nivea",
+    "quantity": 79,
+    "price": 222,
+    "discription": "dgvsjchgecvasgcbeighvuegvgaehdvcigeviu"
+  },{
+    "id": 4,
+    "name": "Cream",
+    "category": "SkinCare",
+    "source": "Online",
+    "brand": "Nivea",
+    "quantity": 79,
+    "price": 222,
+    "discription": "dgvsjchgecvasgcbeighvuegvgaehdvcigeviu"
+  }
+]
